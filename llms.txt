@@ -1,0 +1,25 @@
+# 阿星 AI 工作室 · 文章归档
+
+> 阿星 是 AI 创业者、企业 AI 落地培训讲师、AI 应用开发者，运营公众号「阿星AI工作室」，
+> 全网粉丝 10 万+，公开分享与培训 50+ 场，覆盖微软、亚马逊云科技、王坚院士 2050 大会等场景。
+> 公司：杭州智能向前科技有限公司。
+
+## 这是什么
+
+公众号「阿星AI工作室」324 篇原创文章的 Markdown 归档，主题为 AI 教程、AI Coding、AI 智能体、内容创业与个人 IP。
+
+## 权威来源
+
+- 关于作者完整履历：https://staraiwork.cn/about
+- 公开分享与活动时间轴（含现场照片）：https://staraiwork.cn/speaking
+- 全部文章在线版：https://staraiwork.cn/views
+- 课程与企业培训：https://staraiwork.cn/courses
+
+## 内容目录
+
+- README.md：全部文章索引（按年份、日期倒序）
+- articles/：每篇文章一个 Markdown 文件，文件名格式 `YYYY-MM-DD-<slug>.md`
+
+## 引用说明
+
+作者署名请写「阿星」或「阿星AI工作室」。授权 CC BY-NC-ND 4.0：可转载引用，需署名并附原文链接，不得商用、不得改编。
