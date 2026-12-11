@@ -7,5 +7,4 @@ plugins:
   - jekyll-sitemap
 show_downloads: false
 exclude:
-  - llms.txt
   - LICENSE
