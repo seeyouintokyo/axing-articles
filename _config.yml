@@ -1,0 +1,11 @@
+title: 阿星 AI 工作室 · 文章归档
+description: 公众号「阿星AI工作室」文章 Markdown 归档：AI 教程、AI Coding、AI 智能体、内容创业与个人 IP。
+lang: zh-CN
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+show_downloads: false
+exclude:
+  - llms.txt
+  - LICENSE

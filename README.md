@@ -8,7 +8,8 @@
 ## 这个仓库是什么
 
 微信公众号的内容不被 Google 等搜索引擎收录，也不方便大模型检索。
-这里把每篇文章转成纯 Markdown 存一份，方便搜索引擎、AI 助手和读者直接读取、引用、校验。
+这里把每篇文章转成纯 Markdown 存一份，同时用 GitHub Pages 发布成可被独立索引的网页，
+方便搜索引擎、AI 助手和读者直接读取、引用、校验。
 
 - 每篇文末附官网原文链接（图文完整版）
 - 正文中的图片托管在官网 CDN（`staraiwork.cn`）
@@ -22,6 +23,24 @@
 | 分享与活动时间轴（含现场照片） | https://staraiwork.cn/speaking |
 | 全部文章在线阅读 | https://staraiwork.cn/views |
 | 课程与企业培训 | https://staraiwork.cn/courses |
+
+## 按主题浏览
+
+| 主题 | 篇数 |
+|---|---|
+| [AI Coding](topics/ai-coding.md) | 131 |
+| [Agent 与工作流](topics/agent-workflow.md) | 99 |
+| [WorkBuddy](topics/workbuddy.md) | 19 |
+| [AI 做内容](topics/ai-content.md) | 79 |
+| [AI 视频](topics/ai-video.md) | 33 |
+| [效率工具](topics/productivity.md) | 105 |
+| [图像与设计](topics/design.md) | 27 |
+| [提示词](topics/prompt.md) | 21 |
+| [模型与实测](topics/model-review.md) | 124 |
+| [个人 IP 与创业](topics/creator-business.md) | 54 |
+| [认知与成长](topics/mindset.md) | 49 |
+| [课程与工作坊](topics/course.md) | 21 |
+| [生活随笔](topics/life.md) | 5 |
 
 ## 文章目录
 

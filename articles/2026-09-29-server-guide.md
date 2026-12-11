@@ -1,4 +1,5 @@
 ---
+layout: default
 title: "不懂技术，怎么问 AI 选出适合自己的服务器"
 date: 2026-09-29
 slug: "server-guide"
@@ -6,11 +7,14 @@ author: 阿星
 canonical: https://staraiwork.cn/views/server-guide
 summary: "大多数人买服务器是看着默认选项直接下单，买回来才发现跑不起来或花了一半冤枉钱。给你一套四轮对话提问模板，直接问 AI 避坑。"
 reading_minutes: 17
+tags: ["AI Coding", "AI 做内容", "效率工具"]
 source: 公众号「阿星AI工作室」
 license: CC BY-NC-ND 4.0
 ---
 
 # 不懂技术，怎么问 AI 选出适合自己的服务器
+
+{% raw %}
 
 哈喽，大家好！
 
@@ -319,6 +323,8 @@ certbot 会自动改好 Nginx 配置、申请证书、设置续期。相比之�
 文里的价格和期限都对过腾讯云官方定价页和产品文档，实际下单以页面显示为准。
 
 OK，我是阿星 更多AI应用，我们下期再见👋
+
+{% endraw %}
 
 ---
 

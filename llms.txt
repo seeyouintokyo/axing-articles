@@ -18,7 +18,8 @@
 ## 内容目录
 
 - README.md：全部文章索引（按年份、日期倒序）
-- articles/：每篇文章一个 Markdown 文件，文件名格式 `YYYY-MM-DD-<slug>.md`
+- articles/：每篇文章一个 Markdown 文件，文件名 `YYYY-MM-DD-<slug>.md`，frontmatter 含 title / date / tags / canonical
+- topics/：按主题聚合的文章列表（AI Coding、Agent 与工作流、WorkBuddy、AI 做内容、AI 视频、效率工具、图像与设计、提示词、模型与实测、个人 IP 与创业、认知与成长、课程与工作坊、生活随笔）
 
 ## 引用说明
 
